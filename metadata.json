@@ -1,0 +1,7 @@
+{
+  "name": "Smile Story",
+  "description": "Interactive dental clinic website with 3D galleries and a webcam mirror.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
